@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Taptap Solar Monitor",
+        "description": "Enter the connection details for your Taptap server",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "scan_interval": "Update interval (seconds)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to Taptap server. Please check the host and port.",
+      "invalid_response": "Invalid response from Taptap server. Please ensure the server is running correctly.",
+      "unknown": "Unexpected error occurred"
+    },
+    "abort": {
+      "already_configured": "This Taptap server is already configured"
+    }
+  }
+}
